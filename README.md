@@ -15,7 +15,7 @@ Software engineer focused on Rust and Ethereum systems, with TypeScript and Reac
 
 | Project | Engineering work | Stack |
 | --- | --- | --- |
-| **[Rust Ethereum MEV Research Engine](https://github.com/mgebrishvili22/rust-ethereum-mev-engine)** | Rust transaction-processing research with DEX route analysis, REVM simulation, Solidity execution prototypes, Foundry tests, and relay telemetry. | Rust · Alloy · REVM · Solidity · Foundry · Tokio |
+| **[Rust Ethereum MEV Bot](https://github.com/mgebrishvili22/rust-ethereum-mev-bot)** | Rust MEV bot prototype for low-latency event processing, DEX route analysis, REVM simulation, Solidity/Foundry execution, and relay telemetry. | Rust · Alloy · REVM · Solidity · Foundry · Tokio |
 | **[Browser Face Swap Studio](https://github.com/mgebrishvili22/browser-face-swap-studio)** | On-device photo and video processing with a fast preview path, ONNX inference, appearance controls, and export. | React 19 · TypeScript · MediaPipe · ONNX · WebGPU |
 | **[Live Signal Copier](https://github.com/mgebrishvili22/live-signal-copier)** | Captures live streams, combines OCR and speech, extracts and validates structured signals, then delivers them to Telegram or a webhook. | TanStack Start · TypeScript · tesseract.js · Electron · Supabase |
 | **[Montera — Mountain Travel Platform](https://github.com/mgebrishvili22/montera-travel-platform)** | Multilingual travel marketplace with traveller booking, guide tools, a partner portal, and checkout flows. | React 19 · TypeScript · Firebase · Stripe · Leaflet |
