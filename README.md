@@ -1,6 +1,6 @@
 # Hi, I'm Giorgi 👋
 
-Full-stack developer from Tbilisi, Georgia. I build TypeScript/React products where AI is part of the product, not a bolt-on — real-time pipelines, on-device computer vision, and full-stack platforms with real users and real payments.
+Full-stack developer from Tbilisi, Georgia. I build TypeScript/React products where AI is part of the product, not a bolt-on — real-time pipelines, on-device computer vision, and full-stack platforms with booking and payment workflows.
 
 I care about the unglamorous parts: typed boundaries, predictable data flow, and pipelines that degrade gracefully when a model or an API is unavailable.
 
